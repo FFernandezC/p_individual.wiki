@@ -1,6 +1,6 @@
 ## Que s'ha fet en aquesta pràctica
 
-En aquesta pràctica hem creat un compte de guithub amb les configuracions pertinents. En el meu cas ja tenia el compte creat encara que, no se quina configuració vaig posar. A més, hem creat diferents "issues" amb un nou label. També hem penjat una petita web.
+En aquesta pràctica hem creat un compte de Guithub amb les configuracions pertinents. En el meu cas ja tenia el compte creat encara que, no se quina configuració vaig posar. A més, hem creat diferents "issues" amb un nou label. També hem penjat una petita web.
 
 ## Com s’ha obtingut el “personal access token”
 
