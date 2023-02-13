@@ -4,4 +4,4 @@ En aquesta pràctica hem creat un compte de guithub amb les configuracions perti
 
 ## Com s’ha obtingut el “personal access token”
 
-El "personal access token" s'ha obtingut utilitzant el menu desplegable en la icona del perfil i despès "settings". Despés a 
+El "personal access token" s'ha obtingut utilitzant el menu desplegable en la icona del perfil i despès "settings". Despés a "Developer settings" i anem a "access token". Aquí li diem que ens generi una clau.
