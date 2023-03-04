@@ -7,7 +7,7 @@ En aquesta pràctica hem donat format a les diferents pàgines del projecte util
 
 #### Coses fetes
 * En la pàgina principal he creat un "header" on hi ha una imatge amb títol de l'assignatura i un breu resum de que és aquest lloc web.
-* He creat un menú simple utilitzant les llistes HTML (<ul><li>) i donant-li un format adequat a l'estètica de la web.
+* He creat un menú simple utilitzant les llistes HTML i donant-li un format adequat a l'estètica de la web.
 * Com la pàgina quedava una mica buida, he pensat a posar una llista de jocs a sota. En aquesta llista apareix la imatge, el títol i una breu descripció del joc. A més del botó que et porta directament al menú del joc.
 * He afegit un "favicon" que apareix en la pestanya del navegador. **NOTA:** Les imatges són fetes per mi menys la imatge del "header" que és de la UOC.
 
