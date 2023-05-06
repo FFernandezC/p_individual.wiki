@@ -25,3 +25,5 @@ A més, una de les coses més difícils ha sigut el fet de carregar la partida, 
 
 ## Parts no acabades
 No he pogut acabar el treball, concretament no he fet el segon mode on el jugador ha d'anar superant nivells fins que perdi. Això és l'única part que m'ha faltat per implementar. Òbviament com que no està implementat, en Ranking i en la llista de partides guardades no apareix de quina modalitat prové.
+
+**NOTA**: No he tancat les issues de la part que faltava per fer.
